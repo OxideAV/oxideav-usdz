@@ -1,4 +1,4 @@
-//! `.usdc` → [`usda::Layer`] — materialise a Crate file into the same
+//! `.usdc` → [`usda::Layer`](crate::usda::Layer) — materialise a Crate file into the same
 //! prim-tree model the USDA text parser produces, so the whole
 //! downstream pipeline (composition, `usd_to_scene`) consumes binary
 //! layers unchanged.

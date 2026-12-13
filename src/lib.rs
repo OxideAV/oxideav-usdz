@@ -24,11 +24,11 @@
 //!   - `UsdShade` `info:id == "UsdPreviewSurface"` → `Material`
 //!     with PBR slots populated.
 //!   - `info:id == "UsdUVTexture"` → `Texture` whose `ImageData`
-//!     wraps a [`ZipStoredAsset`](crate::asset_source::ZipStoredAsset)
+//!     wraps a [`ZipStoredAsset`]
 //!     so the inner ZIP-stored bytes can later pass through into a
 //!     USDZ → USDZ writer without re-compression.
 //!   - `upAxis = "Y" | "Z"` and `metersPerUnit` map onto
-//!     [`Scene3D::up_axis`] + [`Scene3D::unit`].
+//!     [`Scene3D::up_axis`](oxideav_mesh3d::Scene3D::up_axis) + [`Scene3D::unit`](oxideav_mesh3d::Scene3D::unit).
 //!
 //! Round 2 adds the **USDZ encoder**:
 //!
@@ -52,7 +52,7 @@
 //!   [`AudioEmitter`](oxideav_mesh3d::AudioEmitter) +
 //!   [`AudioSource`](oxideav_mesh3d::AudioSource) on the scene.
 //!   In-archive `filePath` references resolve through
-//!   [`ZipStoredAsset`](crate::ZipStoredAsset) so the writer's
+//!   [`ZipStoredAsset`] so the writer's
 //!   pass-through optimisation extends to audio bytes; external
 //!   paths land in
 //!   [`AudioData::External`](oxideav_mesh3d::AudioData::External).

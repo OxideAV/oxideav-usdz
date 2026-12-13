@@ -1,20 +1,20 @@
 //! [`UsdzDecoder`] — implements
-//! [`Mesh3DDecoder`](oxideav_mesh3d::Mesh3DDecoder) for the USDZ
+//! [`Mesh3DDecoder`] for the USDZ
 //! container.
 //!
 //! The decode pipeline is:
 //!
-//! 1. Walk the ZIP central directory ([`zip::walk`](crate::zip::walk))
+//! 1. Walk the ZIP central directory ([`zip::walk`])
 //!    to enumerate entries with verified 64-byte alignment.
 //! 2. Pick the Default Layer — the first entry whose extension is
 //!    `.usd` / `.usda` / `.usdc` (a generic `.usd` dispatches on the
 //!    header byte run per spec §16.1).
 //! 3. Parse the layer — the ASCII text form via
-//!    [`usda::parse`](crate::usda::parse), the binary Crate form via
-//!    [`usdc_layer::layer_from_usdc`](crate::usdc_layer::layer_from_usdc).
+//!    [`usda::parse`], the binary Crate form via
+//!    [`usdc_layer::layer_from_usdc`].
 //! 4. Translate the prim tree into a
-//!    [`Scene3D`](oxideav_mesh3d::Scene3D) via
-//!    [`usd_to_scene::translate`](crate::usd_to_scene::translate).
+//!    [`Scene3D`] via
+//!    [`usd_to_scene::translate`].
 
 use std::sync::Arc;
 

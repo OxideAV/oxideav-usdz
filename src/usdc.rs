@@ -1026,7 +1026,7 @@ const INT_CODED_TRAILING_SLACK: usize = 16;
 /// stream carrying `count` elements: the 4-byte common-delta
 /// preamble, plus `ceil(count/4)` control bytes, plus at most 4
 /// payload bytes per element (the code-3 `int32` case), plus
-/// [`INT_CODED_TRAILING_SLACK`].
+/// `INT_CODED_TRAILING_SLACK`.
 ///
 /// Used as the [`CompressedBuffer::decompress`] budget when the
 /// decompressed form is a §3b stream (FIELDS name indices, the

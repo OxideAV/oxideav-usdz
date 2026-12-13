@@ -1,10 +1,10 @@
 //! [`UsdzEncoder`] — implements
-//! [`Mesh3DEncoder`](oxideav_mesh3d::Mesh3DEncoder) for USDZ.
+//! [`Mesh3DEncoder`] for USDZ.
 //!
 //! The encode pipeline is the inverse of [`UsdzDecoder`](crate::UsdzDecoder):
 //!
 //! 1. Serialise the [`Scene3D`] to a USDA text layer via
-//!    [`usda_writer::write_layer`](crate::usda_writer::write_layer).
+//!    [`usda_writer::write_layer`].
 //! 2. Pull every texture's bytes through
 //!    [`AssetSource`](oxideav_mesh3d::AssetSource), preferring the
 //!    `raw_storage(scheme = "zip-stored")` pass-through path when

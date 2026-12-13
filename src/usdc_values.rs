@@ -1,7 +1,7 @@
 //! §16.3.9 / §16.3.10 — typed decoding of Crate value representations.
 //!
 //! [`ValueDecoder`] resolves a §4.3 [`ValueRep`] to a concrete
-//! [`usda::Value`], so a `.usdc` field decodes to the same value model
+//! [`usda::Value`](crate::usda::Value), so a `.usdc` field decodes to the same value model
 //! the USDA text parser produces and the whole downstream pipeline
 //! (composition, `usd_to_scene`) can consume it unchanged.
 //!
